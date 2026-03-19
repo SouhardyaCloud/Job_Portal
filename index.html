@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Portal Mini Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dashboard">
+        <header>
+            <h1>🚀 Remote Job Portal</h1>
+            <div class="controls">
+                <input type="text" id="search-input" placeholder="Search jobs or companies...">
+                <select id="type-filter">
+                    <option value="all">All Types</option>
+                    <option value="full_time">Full Time</option>
+                    <option value="contract">Contract</option>
+                </select>
+            </div>
+        </header>
+
+        <main>
+            <div id="loader">Loading jobs...</div>
+            <div id="jobs-container" class="grid"></div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
